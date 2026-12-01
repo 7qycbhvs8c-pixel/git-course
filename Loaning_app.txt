@@ -1,0 +1,5 @@
+get user info..
+check bankinng records..
+check credit scores..
+
+qualified (y/n)?
